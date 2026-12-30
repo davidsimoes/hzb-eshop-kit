@@ -250,7 +250,7 @@
     "platform": {
       "title": "Platforma",
       "shopify": "Začít Shopify e-shop",
-      "description": "Nejpopulárnější globální e-commerce platforma na světě"
+      "description": "Nejpopulárnější globální e-commerce platforma na světě. Partnerský odkaz: když přes něj začneš platit za Shopify, můžu dostat provizi."
     },
     "education": {
       "title": "Vzdělávání",
@@ -342,7 +342,7 @@
           "title": "Připravit právní dokumenty",
           "description": "VOP (vč. 14denního práva na odstoupení od smlouvy), zásady ochrany osobních údajů (GDPR), reklamační řád",
           "time": "2 hodiny",
-          "tips": "Použij generátor VOP online nebo se poraď s právníkem. Reklamační řád nemusí být samostatný dokument, informace o právech z vadného plnění bývají součástí VOP. Nově je potřeba i snadné online odstoupení od smlouvy, ale neboj, většina platforem (Shoptet, Shopify přes aplikace) na to už má hotové řešení, takže to za tebe nejčastěji vyřeší platforma. Pravidla se mění, ověř si aktuální stav k datu spuštění (nebo se poraď s odborníkem). Tohle není právní poradenství."
+          "tips": "Použij generátor VOP online nebo se poraď s právníkem. Reklamační řád nemusí být samostatný dokument, informace o právech z vadného plnění bývají součástí VOP. Od 1. 1. 2027 je potřeba i tlačítko pro online odstoupení od smlouvy, ale neboj, většina platforem (Shoptet, Shopify přes aplikace) na to už má hotové řešení, takže to za tebe nejčastěji vyřeší platforma. Pravidla se mění, ověř si aktuální stav k datu spuštění (nebo se poraď s odborníkem). Tohle není právní poradenství."
         },
         "moodboard": {
           "title": "Vytvořit moodboard značky",
@@ -684,8 +684,8 @@
         "title": "Doporučené banky",
         "items": [
           "Fio banka - 0 Kč měsíčně, dobrý internet banking",
-          "ČSOB - podnikatelský účet od 149 Kč/měsíc",
-          "Airbank - od 199 Kč/měsíc s kartou zdarma"
+          "ČSOB - Podnikatelský účet Online 0 Kč měsíčně",
+          "Air Bank - podnikatelský účet 0 Kč měsíčně"
         ]
       },
       "payment": {
@@ -700,29 +700,29 @@
       "shipping": {
         "title": "Dopravci a náklady",
         "items": [
-          "Česká pošta - balík do 1kg od 99 Kč",
-          "PPL - doručení do 24h od 79 Kč",
-          "DPD - doručení další den od 89 Kč",
-          "Zásilkovna - výdejní místa od 39 Kč",
-          "Balíkovna - výdejní místa a boxy, od 59 Kč"
+          "Česká pošta - balík na adresu, cenu ověř v ceníku",
+          "PPL - balík bez smlouvy od 76 Kč",
+          "DPD - balík na adresu i na výdejní místo, cenu ověř v ceníku",
+          "Zásilkovna - Z-BOX a výdejní místa, pro e-shopy od 62 Kč bez DPH plus příplatky, bez smlouvy od 89 Kč",
+          "Balíkovna - výdejní místa a boxy, od 89 Kč"
         ]
       },
       "platforms": {
         "title": "E-shop platformy",
         "items": [
-          "Shoptet - Free zdarma, placené tarify od 440 Kč/měsíc (český)",
-          "Upgates - od 450 Kč/měsíc (český)",
-          "Shopify - od $29/měsíc (~700 Kč)",
+          "Shoptet - Free zdarma (do 10 produktů), placené tarify od 440 Kč/měsíc bez DPH (český)",
+          "Upgates - od 450 Kč/měsíc bez DPH (český)",
+          "Shopify - 670 Kč/měsíc, při roční platbě 499 Kč/měsíc",
           "WooCommerce - zdarma + hosting od 200 Kč/měsíc"
         ]
       },
       "legal": {
         "title": "Právní náklady",
         "items": [
-          "Živnostenský list - 1000 Kč jednorázově",
+          "Živnostenský list - 1000 Kč jednorázově, elektronicky 800 Kč",
           "Obchodní podmínky - od 5000 Kč (právník)",
           "GDPR compliance - od 3000 Kč konzultace",
-          "Ochrana spotřebitele - povinné info zdarma na portálu APPE"
+          "Ochrana spotřebitele - povinné info zdarma na webu ČOI (coi.gov.cz)"
         ]
       },
       "marketing": {
@@ -902,7 +902,7 @@
           },
           {
             "q": "Co potřebuju po právní stránce na úplný start? Od živnosti po VOP",
-            "a": "Žádné drama, ale pár věcí mít musíš. (Tohle není právní poradenství, jen praktický přehled. U konkrétní situace se opři o oficiální zdroje nebo o účetní/právničku.)\n\n1. Podnikatelské oprávnění: pro začátečnici je nejjednodušší OSVČ, tedy živnost. Ohlásíš ji na živnostenském úřadě nebo online, zaplatíš správní poplatek a můžeš podnikat. Po ohlášení dostaneš IČO.\n\n2. Daně a pojištění: daň z příjmů a sociální/zdravotní pojištění řeš s účetní. Pro malý start často stačí paušální daň (jedna platba měsíčně, jde využít jen do 2 milionů Kč příjmů a dokud nejsi plátkyní DPH) nebo paušální výdaje procentem.\n\n3. DPH: plátkyní DPH se nemusíš stát hned. Povinná registrace přichází až při překročení obratu, ověř si aktuální výši.\n\n4. Obchodní podmínky a GDPR: viz otázka o minimálních právních požadavcích níže, nebo si přečti celý průvodce.",
+            "a": "Žádné drama, ale pár věcí mít musíš. (Tohle není právní poradenství, jen praktický přehled. U konkrétní situace se opři o oficiální zdroje nebo o účetní/právničku.)\n\n1. Podnikatelské oprávnění: pro začátečnici je nejjednodušší OSVČ, tedy živnost. Ohlásíš ji na živnostenském úřadě nebo online, zaplatíš správní poplatek a můžeš podnikat. Po ohlášení dostaneš IČO.\n\n2. Daně a pojištění: daň z příjmů a sociální/zdravotní pojištění řeš s účetní. Pro malý start často stačí paušální daň (jedna platba měsíčně, jde využít jen do 2 milionů Kč příjmů a dokud nejsi plátkyní DPH) nebo paušální výdaje procentem.\n\n3. DPH: plátkyní DPH se nemusíš stát hned. Povinná registrace přichází až při překročení obratu, ověř si aktuální výši.\n\n4. Evidence tržeb (EET): od 1. 1. 2027 platí znovu. Online platby v e-shopu se neevidují, peníze přijaté osobně (trh, osobní odběr) ano.\n\n5. Obchodní podmínky a GDPR: viz otázka o minimálních právních požadavcích níže, nebo si přečti celý průvodce.",
             "links": [
               {
                 "text": "Jak získat živnostenský list (Jak podnikat)",
@@ -926,7 +926,7 @@
           },
           {
             "q": "Jaké jsou absolutně minimální právní požadavky pro nový e-shop v ČR?",
-            "a": "Když rozjíždíš e-shop, musíš mít ze zákona:\n\n- Obchodní podmínky (VOP): identifikaci prodejce (jméno/firma, IČO, kontakt), cenu, dopravu, platby, právo na odstoupení od smlouvy do 14 dní bez udání důvodu (lhůta běží od převzetí zboží) a informace o právech z vadného plnění.\n- Informace o právech z vadného plnění (reklamace): jak může zákaznice uplatnit reklamaci. Nemusí to být samostatný dokument, nejčastěji bývá součástí obchodních podmínek.\n- Zásady ochrany osobních údajů (GDPR): jak nakládáš s osobními daty zákaznic.\n- Správné údaje o sobě: IČO, adresa, ceny včetně DPH.\n- Snadné online odstoupení od smlouvy: nová evropská povinnost, aby zákaznice mohla odstoupit od smlouvy stejně snadno online, jako nakoupila. Neboj se tím stresovat, většina platforem (Shoptet, Shopify přes aplikace) na to už má hotové řešení, takže to za tebe nejčastěji vyřeší platforma.\n\nVětšinu textů (VOP, GDPR) ti vygeneruje platforma nebo připravené šablony. Nejjistější jsou vzory od APEK. AI použij na první návrh, ale finální verzi nech projít člověkem.",
+            "a": "Když rozjíždíš e-shop, musíš mít ze zákona:\n\n- Obchodní podmínky (VOP): identifikaci prodejce (jméno/firma, IČO, kontakt), cenu, dopravu, platby, právo na odstoupení od smlouvy do 14 dní bez udání důvodu (lhůta běží od převzetí zboží) a informace o právech z vadného plnění.\n- Informace o právech z vadného plnění (reklamace): jak může zákaznice uplatnit reklamaci. Nemusí to být samostatný dokument, nejčastěji bývá součástí obchodních podmínek.\n- Zásady ochrany osobních údajů (GDPR): jak nakládáš s osobními daty zákaznic.\n- Správné údaje o sobě: IČO, adresa, ceny včetně DPH.\n- Snadné online odstoupení od smlouvy: od 1. 1. 2027 povinné tlačítko, aby zákaznice mohla odstoupit od smlouvy stejně snadno online, jako nakoupila. Neboj se tím stresovat, většina platforem (Shoptet, Shopify přes aplikace) na to už má hotové řešení, takže to za tebe nejčastěji vyřeší platforma.\n\nVětšinu textů (VOP, GDPR) ti vygeneruje platforma nebo připravené šablony. Nejjistější jsou vzory od APEK. AI použij na první návrh, ale finální verzi nech projít člověkem.",
             "links": [
               {
                 "text": "Dostupný advokát – Jak správně založit e-shop",

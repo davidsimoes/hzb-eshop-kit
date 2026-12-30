@@ -29,10 +29,15 @@
 5. **Ochrana osobních údajů (GDPR):** zásady zpracování osobních údajů + souhlas
    s cookies, pokud měříš návštěvnost/reklamu.
 6. **Informační povinnosti:** viditelně kontakt, dodací podmínky a informace o právech z vadného plnění (často součástí obchodních podmínek).
-7. **Tlačítko „Odstoupit od smlouvy":** evropský požadavek účinný od 19. 6. 2026
-   (směrnice 2023/2673) na snadné online odstoupení, tedy viditelné, vždy dostupné
-   tlačítko pro odstoupení od smlouvy. Nelekej se toho: většina platforem (Shoptet, Shopify přes aplikace)
+7. **Tlačítko „Odstoupit od smlouvy“:** v Česku povinné od 1. 1. 2027
+   (nový § 1830a občanského zákoníku, zákon č. 159/2026 Sb.). Zákaznice musí mít možnost
+   odstoupit od smlouvy online: jedno tlačítko pro odstoupení, druhé pro potvrzení
+   a ty jí pak pošleš potvrzení o přijetí. Nelekej se toho: většina platforem (Shoptet, Shopify přes aplikace)
    to už řeší za tebe. Stačí ověřit, jak to tvoje platforma řeší.
+8. **Evidence tržeb (EET):** od 1. 1. 2027 platí znovu, tentokrát pro všechny obory.
+   Platby na dálku (platební brána, převod na účet) se neevidují. Dobírka přes poštovní
+   službu také ne. Evidovat ale musíš peníze přijaté osobně, třeba na trhu nebo při
+   osobním odběru. Podrobnosti najdeš na [eet.gov.cz](https://eet.gov.cz/cs/koho-se-eet-tyka/kdo-musi-evidovat-trzby).
 
 > Většinu textů (VOP, GDPR, informace o reklamaci) ti vygeneruje platforma nebo generátor
 > šablon. Reklamační řád přitom nemusí být samostatný povinný dokument, informace
